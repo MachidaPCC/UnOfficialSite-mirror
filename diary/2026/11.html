@@ -262,7 +262,7 @@
 <div class="d_content">
 <p>どうも、おうちです。何のネタもなく書き始めるというのも久しぶりな気がします。</p><br>
 <p>今日は kb と点ありがデュエルマスターズで対戦していました。kb は元デュエリストで、点ありに現在の状況を教わりながらといった見た目。デッキの構築とか楽しそうですよね、金がかかることに目をつむれば。というわけで、今日はカードゲームの話でもしますかな。といってもトレーディング何とかには疎いので、ちょうど今週の月曜日にやった「ニムト」のことを語ってみます。</p><br>
-<p>「ニムト」は wolfgang Kramer 考案の 2～10 人用対戦ゲーム。例によってドイツ人で、日本ではメビウスが輸入しているのが有名だと思います。<a href="https://www.mobius-games.co.jp/Amigo/6nimmt.htm">ホームページ</a>で未だに frame タグを使っているような企業ですが、売ってるゲームはハズレがないのでお勧めです。ワードバスケット、ガイスターなんか特に面白いですよ。とにかくこのニムトというゲームを、月曜日にパソコン同好会でプレイしたのです。</p>
+<p>「ニムト」は wolfgang Kramer 考案の 2～10 人用対戦ゲーム。例によってドイツ人で、日本ではメビウスが輸入しているのが有名だと思います。<a href="https://www.mobius-games.co.jp/Amigo/6nimmt.htm">ホームページ</a> で未だに frame タグを使っているような企業ですが、売ってるゲームはハズレがないのでお勧めです。ワードバスケット、ガイスターなんか特に面白いですよ。とにかくこのニムトというゲームを、月曜日にパソコン同好会でプレイしたのです。</p>
 <p>発端は確か……</p>
 <blockquote>
 ～某日～
@@ -453,7 +453,7 @@
 <!--↓ここからだからねっ！-->
 <section id="10" class="diary" data-author="おうち" data-gen="79">
 <time datetime="2026-11-10"><h3>11月10日 火曜日</h3></time>
-<div class="author">Written by: おうち</div>
+<div class="author">written by おうち</div>
 <div class="d_content">
 <p>こんにちは。おうちです。今月は日記の調子がいいですね、既に普段の半分くらいのファイルサイズになっています。</p><br>
 <p>小説紹介をします。マーガレット・ミラー『殺す風』を読みまみた。どうしてか、このところ小説の受容体がうまくはたらかなくて停滞してしまっていたので、結構久しぶりですね。</p><br>
@@ -483,7 +483,7 @@
 <time datetime="2026-11-12"><h3>11月12日 木曜日</h3></time>
 <div class="author">written by おうち</div>
 <div class="d_content">
-<p>どうも、おうちです。邪悪な bookmarklet 第 2 弾、適当なサイトから歌詞をコピーする機能のものを作ってみました。<a href="javascript:((d={'www.uta-net.com':'#kashi_area','utaten.com':'.hiragana','petitlyrics.com':'#lyrics','j-lyric.net':'#Lyric','ikuina.com':'.entry-content%3Ep:nth-child(2)','www.kkbox.com':'.lyrics%3Ep:nth-child(3)','lyricstranslate.com':'#song-body',},f=function(s){navigator.clipboard.writeText(s.replace(/^\s+|\s+$/g,''))})=%3E{const%20a=document.querySelector(d[document.domain]);a.querySelectorAll('rt,.rt').forEach(v=%3Ev.remove());if(document.domain==='petitlyrics.com')$.post('/com/get_lyrics.ajax',{lyrics_id:document.querySelector('meta[property=%22dable:item_id%22]').content},(x,y,z)=%3Ef(x.map(v=%3EBase64.decode(v.lyrics)).join('\n')));else%20f(a.innerText);alert('copied!');})();">こちら</a>からブックマークバーにドラッグなどして、どうぞ。700 バイト近くと予想外にサイズが大きくなってしまった。</p><br>
+<p>どうも、おうちです。邪悪な bookmarklet 第 2 弾、適当なサイトから歌詞をコピーする機能のものを作ってみました。<a href="javascript:((d={'www.uta-net.com':'#kashi_area','utaten.com':'.hiragana','petitlyrics.com':'#lyrics','j-lyric.net':'#Lyric','ikuina.com':'.entry-content%3Ep:nth-child(2)','www.kkbox.com':'.lyrics%3Ep:nth-child(3)','lyricstranslate.com':'#song-body',},f=function(s){navigator.clipboard.writeText(s.replace(/^\s+|\s+$/g,''))})=%3E{const%20a=document.querySelector(d[document.domain]);a.querySelectorAll('rt,.rt').forEach(v=%3Ev.remove());if(document.domain==='petitlyrics.com')$.post('/com/get_lyrics.ajax',{lyrics_id:document.querySelector('meta[property=%22dable:item_id%22]').content},(x,y,z)=%3Ef(x.map(v=%3EBase64.decode(v.lyrics)).join('\n')));else%20f(a.innerText);alert('copied!');})();">こちら</a> からブックマークバーにドラッグなどして、どうぞ。700 バイト近くと予想外にサイズが大きくなってしまった。</p><br>
 <p>動機。買った CD のメタデータを整理する際、歌詞を手動で入力していたのですが、これがかなり面倒臭いのです。せっかく歌詞を掲載しているサイトを見つけても、JAS なんとかのせいで直接コピーできないように細工されてるので、開発者ツールを開いて innerHTML をコピーし、br タグを改行に置換し……と大変な手間を要します。そこで、適当なサイトから歌詞をコピーできる bookmarklet を作ってしまおうと思いたったわけです。</p><br>
 <p>使い方は簡単。「歌ネット」「うたてん」といったサイトで目的のページを開いたら、上の bookmarklet を実行するだけ。ワンクリックでクリップボードに歌詞全文がコピーされます。</p><br>
 <p>せっかくなので圧縮前のコードを掲載。</p>
@@ -514,7 +514,7 @@
 })();</pre>
 <p>中途半端に手動で minify しようとしたものを手動で整形したため、汚い。みょんに長いのは URL の列挙と petitlyrics のせい。元々の部分は 3 行程度で済むはずなんだがなあ。</p><br>
 <p>仕組みを解説。</p>
-<p>まず、bookmarklet が実行されたページのドメインを document.domain で取得し、対応する CSS selector を調べます。予めサイトごとに歌詞が含まれる要素を調べて列挙しているだけなので、書いてある 7 つ以外のサイトでは当然動きません。ついでに言うと document.domain は現在では<a href="https://developer.mozilla.org/ja/docs/Web/API/Document/domain">非推奨</a>だそうです、面倒なので使ってしまっていますが。</p>
+<p>まず、bookmarklet が実行されたページのドメインを document.domain で取得し、対応する CSS selector を調べます。予めサイトごとに歌詞が含まれる要素を調べて列挙しているだけなので、書いてある 7 つ以外のサイトでは当然動きません。ついでに言うと document.domain は現在では <a href="https://developer.mozilla.org/ja/docs/Web/API/Document/domain">非推奨</a> だそうです、面倒なので使ってしまっていますが。</p>
 <p>次に、歌詞が含まれる要素を実際に取得し、振り仮名を除きます。これは「うたてん」用の処理です。サイトが petitlyrics でなければ、innerText をコピーさせて終わりです。一件落着。</p>
 <p>で、petitlyrics だった場合です。このサイトは、別の場所からとってきた歌詞を canvas 要素に fillText で描写することで、原理的にコピペ不可能な状態にしています。なかなか小賢しい。仕方ないので、スクリプトを解読して該当部分を組み込んでみました。どうやら base64 エンコードした歌詞を小分けにして json として保存しているようです。まあ、大したことないくせに手間かけさせやがって（＾＾</p><br>
 <p>というわけで、検索エンジンで上位に出てくる大体のサイトに載っている歌詞は、簡単にコピペできるようになりました。次何か買うまで覚えていたら使ってみます。面倒臭がらずもっと早く作っていればよかったなあ。</p>
@@ -613,7 +613,7 @@
 <!--↓ここからだからねっ！-->
 <section id="16" class="diary" data-author="おうち" data-gen="79">
 <time datetime="2026-11-16"><h3>11月16日 月曜日</h3></time>
-<div class="author">Written by: おうち</div>
+<div class="author">written by おうち</div>
 <div class="d_content">
 <p>どうも。寝不足のおうちです。昨日は修学旅行の予定に穴が発見され修正に追われていました。その結果、読書・睡眠・ゲームの 3 つから 1 つ消さないといけなくなり……あとはわかりますね。流石に今日は早く寝ます。</p><br>
 <p>予告どおり小説紹介です。ヴェルヌ『地底旅行』を読みまみた。ヴェルヌも 1 冊くらい読んでおきたいなあというところと、『メイドインアビス』を好んで読んでいるので元ネタは追っておきたいなあというところと。まあ、つくしあきひとがヴェルヌを読んでいるかは知りませんが。どこかのインタヴューで直接影響を受けたのは『銀の匙』だと言っていました。</p><br>
@@ -691,7 +691,7 @@
 <!--↓ここからだからねっ！-->
 <section id="18" class="diary" data-author="おうち" data-gen="79">
 <time datetime="2026-11-18"><h3>11月18日 翠曜日</h3></time>
-<div class="author">Written by: おうち</div>
+<div class="author">written by おうち</div>
 <div class="d_content">
 <p>広島からこんにちは。おうちです。</p><br>
 <h5>集合〜新幹線編</h5>
@@ -861,6 +861,6 @@
 <div id="layout-footer-banner" class="access-diary">
   <script type="text/javascript" src="//xa.shinobi.jp/ufo/192316105"></script>
 </div>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a677053b8e2375ea',t:'MTc5Njg1MDg3Ng=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a677053b8e2375ea',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1b464aad4cb14e2ea25b2030f823e83c","spa":2}' crossorigin="anonymous"></script>
-<div style="text-align: center;"><div style="display: inline-block; position: relative; z-index: 9999;"><script type="text/javascript" charset="utf-8" src="//asumi.shinobi.jp/fire?f=434"></script></div></div></body>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1b464aad4cb14e2ea25b2030f823e83c","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a67fdadde9c7736e',t:'MTc5Njk0MzUxMw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a67fdadde9c7736e',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><div style="text-align: center;"><div style="display: inline-block; position: relative; z-index: 9999;"><script type="text/javascript" charset="utf-8" src="//asumi.shinobi.jp/fire?f=434"></script></div></div></body>
 </html>
