@@ -58,6 +58,8 @@
   <li><a href="#18">12-18 kb</a></li>
   <li><a href="#19">12-19 おうち</a></li>
   <li><a href="#20">12-20 おうち</a></li>
+  <li><a href="#21">12-21 おうち</a></li>
+  <li><a href="#210">12-21 C U</a></li>
   </ol>
 </nav>
 
@@ -925,6 +927,61 @@
 </section>
 <!--↑ここまでだからねっ！-->
 
+<!--↓ここからだからねっ！-->
+<section id="21" class="diary" data-author="おうち" data-gen="79">
+<time datetime="2026-12-21"><h3>12月21日 月曜日</h3></time>
+<div class="author">written by おうち</div>
+<div class="d_content">
+<p>一昨日の朝、外の空気を吸ったら冬の匂いがしました。雨のせいでしょうか。</p><br>
+<p>おうちです。後に回していた <a href="/labo/brick_breaker/">ブロック崩し</a> の話をします。</p><br>
+<p>labo にゲームを投稿するのは 2 度目ですが、相変わらず人を楽しませようという気のないつくり。私がプログラムを書くのが目的なので、最低限のルールだけ実装して放置です。その意味ではインターネットをほとんど使わずにスラスラ書いて完成させられて満足です。</p><br>
+<p>さて、今回も変なことをしてみました。ひとつは背景に画像をアップロードする仕組みです。画像のサイズに合わせてブロックの数が変わるので、好きなボリュームで楽しめます。……実際はアイテムも妨害もない虚無ゲーだし一発アウトだしで遊べたもんじゃありませんが。いちおう背景の拡大率を設定できるようにしてあるので、画像の大きさにかかわらず手頃なサイズに調整できます。</p>
+<p>そういえば知り合いにこれを説明したら「脱衣ブロック崩しみたいだ」と言われてしまいましたが、そんなつもりは毛頭ありません。いや、本当ですよ、信じて……。</p>
+<p>もうひとつ、描画方法が変です。前回の <a href="/labo/hexamaze/">迷路</a> でも canvas ではなく svg を直接操作しましたが、今回は html 要素をそのまま使っています。座標を offset で管理し、css の left と top で移動させているということです。普段省エネ云々を語っている人間とはとても思えないつくり。そのせいで謎の数字を使った微調整が発生してしまってもいます。次何かするならこの方法はナシかなあ。計算が高速になった現代でなければできない芸当ですね。ちなみに要素の offset を直接取得する方法がわからなかったので pageYOffset と clientRect の top を足して求めています。そうすると今度は mouse の offset とズレが生じてしまったので mouse の座標も同じ方法で計算しました。つくづく歪。</p><br>
+<p>なお、当たり判定は雑にボックスでやっているので玉がおかしな挙動を見せることも。倍速モード足したので許してちゃぶだい。</p><br><br>
+<p>そうそう。私が labo で公開した装置群のソースは、このサイト内に限り自由に再利用してもらって構いません。そこまでするほどのものがあるかと問われれば黙するしかありませんが、「リメイクしてやるぜ」という気概のある人が将来現れるといいなあ、という期待を込めて。</p>
+<div class="shiritori">
+<h5>しりとり</h5>
+<dl>
+<dt>マッスグマ（まっすぐま）</dt>
+<dd>真っ直ぐに進むクマ。旧サイトを確認したところ 2017-10 が初登場。</dd>
+</dl>
+</div>
+</div>
+<p class="style-next"><a class="style-jump" href="#layout-header">ページ上部へ</a></p>
+</section>
+<!--↑ここまでだからねっ！-->
+<!--↓ここからだからねっ！-->
+<section id="210" class="diary" data-author="C U" data-gen="00">
+<time datetime="2026-12-21"><h3>12月21日 月曜日</h3></time>
+<div class="author">Written by: C U</div>
+<div class="d_content">
+<p>ども、またまたお世話になりますC Uです。</p><br>
+<p>今の天気ですが、昨夜から降り続いていた雪が止み、白いキャンバスのような曇り空が広がっています。屋根上や草木に少し積雪が見られる程度で、銀世界とは言えませんね。ただ、肌を劈く気温と微風で確実にダメージを負いました。暖房の効いた教室でぬくぬく、1時限目から寝落ちしかけました。</p><br>
+<p>今日は土日の記録です</p>
+<h5>創作譜面(土曜)</h5>
+<p>本職が音ゲーマーなので(n回目)、いつかやろうと思ってたCHUNITHMの創作譜面制作に再チャレンジ。ちょうど1年くらい前に操作が理解できずに挫折し放置していましたが、作りたい曲※を思いついたので重い腰を上げた次第です(※:｢作りたい曲｣とは｢譜面を作りたい曲｣の意味。私には作曲能力も作詞力もありませぬ)。曲は名探偵プリキュア後期ed｢いつかわかる☆きっとあえる｣のTVsize ver. 。音取りが素直で曲長も90秒ほどなので初制作にはもってこいでした。しかしノーツを置くまで、と言いますか音源を挿入して譜面とピッタリ合わせる等セットアップ類に2時間もかかったので、合計の制作時間は6時間程度になってしまいました。</p>
+<p>大まかな作成手順は </p><br>
+<p>置きたい音を超適当に配置→同時押しの追加やスライドの変形(第1成形)→クオリティチェック→ノーツの増量&移動やAIR系ノーツでの装飾(第2成形)→クオリティチェック→装飾の追加(最終整形)</p><br>
+<p>こんな感じにやってました。まあ処女作なのでｶﾅｰﾘ甘めに作ってます。</p>
+<p>ぼちぼちTwitterにでもアップロードしましょうかね？</p>
+<h5>エセ球技大会打ち上げとか(日曜)</h5>
+<p>隣のクラスの友が提案してきたので日曜に開催。とは言っても面子が私(3組)、友(2組)、おうち(2組)、友の友(他校(←？))と、球技大会にほぼ関連がないただの食事会でした。場所も高校生御用達のサイゼリヤで全員の注文を合わせても2400円で済みましたね。エスカルゴが美味しかったです。続いてアニメイトに寄り私がささ恋13巻特装版を、おうち氏がきみ死ぬサイドストーリーを購入し、チラッとブックオフを覗いて解散。その後私と他校の友は3時間強ゲーセンでクネクネしていました。スコアの調子が悪かったのはきっと寒さのせいだ、そうだそうだ。</p>
+<p>家に帰ってからは最近話題の『PUKEY GODDESS SHOT TRICK』の続きをプレイ。私が下手なのか元々そういうゲームなのかは不明ですがすごく時間が持ってかれます。1時間だけやって少しは勉強しようかと思ってましたが気づいたら3時間経過...。なおこれだけやってもまだまだ先が長い。ちょっとずつ進めて行きましょうかねぇ。クリアする前に流行りが終わらなければいいのですが。</p>
+<p>寝る直前になって日中に買ったささ恋をまだ読んでいないことに気づき爆速で読み、おうち氏に渡すために袋に入れて就寝。ここまで25分。ちなみに、今日の朝に渡してから10分ほどで私の元に返ってきました。読む速度早すぎない？</p><br>
+<p>以上、冬休み中も寄稿できたらいいですね。</p>
+<p>それじゃ -ω-)ﾉｼ</p>
+<div class="shiritori">
+<h5>しりとり</h5>
+<dl>
+<dt>マモントロー（まもんとろー）</dt>
+<dd>『PUKEY GODDESS SHOT TRICK』に登場する地獄のお酒。度数は5。これを飲めたらファム虐に1歩近づける。</dd>
+</dl>
+</div>
+</div>
+<p class="style-next"><a class="style-jump" href="#layout-header">ページ上部へ</a></p>
+</section>
+<!--↑ここまでだからねっ！-->
 <!--↑ここに新しい日記を挿れるんだからねっ！-->
 
 
@@ -943,6 +1000,5 @@
 <div id="layout-footer-banner" class="access-diary">
   <script type="text/javascript" src="//xa.shinobi.jp/ufo/192316105"></script>
 </div>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6cea9ee5c3ed797',t:'MTc5Nzc2OTg4Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6cea9ee5c3ed797',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1b464aad4cb14e2ea25b2030f823e83c","spa":2}' crossorigin="anonymous"></script>
-<div style="text-align: center;"><div style="display: inline-block; position: relative; z-index: 9999;"><script type="text/javascript" charset="utf-8" src="//asumi.shinobi.jp/fire?f=434"></script></div></div></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6d7fb774e9d3bf9',t:'MTc5Nzg2NzU5NQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6d7fb774e9d3bf9',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><div style="text-align: center;"><div style="display: inline-block; position: relative; z-index: 9999;"><script type="text/javascript" charset="utf-8" src="//asumi.shinobi.jp/fire?f=434"></script></div></div></body>
 </html>
